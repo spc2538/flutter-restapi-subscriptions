@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"django-login-firebase","appId":"1:629759894288:android:88241f2978869bda1c3b95","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"django-login-firebase","configurations":{"android":"1:629759894288:android:88241f2978869bda1c3b95"}}}}}}
